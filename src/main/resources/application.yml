@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: Sending Emails
+  mail:
+    host: smtp.example.com
+    port: 465
+    username: suporte@example.br
+    password: password
+    properties:
+      mail:
+        smtp:
+          auth: true
+          ssl:
+            enable: true
